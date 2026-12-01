@@ -143,7 +143,7 @@ function ConfirmCancelDialog({ booking, onConfirm, onCerrar }: ConfirmCancelDial
           <button
             onClick={onCerrar}
             disabled={enviando}
-            className="px-5 py-2.5 border border-accent font-sans text-xs font-light text-text-muted hover:border-primary hover:text-primary transition-colors"
+            className="px-5 py-2.5 border border-accent font-sans text-xs font-light text-text-muted hover:border-primary hover:text-navy transition-colors"
           >
             Volver
           </button>
@@ -288,11 +288,11 @@ function ModalNuevaCita({ fechaInicial, onGuardar, onCerrar }: ModalNuevaCitaPro
 
           <div className="flex gap-3 pt-2">
             <button type="submit" disabled={guardando || !form.nombre}
-              className="flex-1 py-3 bg-primary text-white font-sans text-sm font-light tracking-widest uppercase hover:bg-primary-dark transition-colors disabled:bg-accent disabled:text-text-muted">
+              className="flex-1 py-3 bg-navy text-white font-sans text-sm font-light tracking-widest uppercase hover:bg-primary-dark transition-colors disabled:bg-accent disabled:text-text-muted">
               Guardar cita
             </button>
             <button type="button" onClick={onCerrar}
-              className="px-6 py-3 border border-accent font-sans text-sm font-light text-text-muted hover:border-primary hover:text-primary transition-colors">
+              className="px-6 py-3 border border-accent font-sans text-sm font-light text-text-muted hover:border-primary hover:text-navy transition-colors">
               Cancelar
             </button>
           </div>
@@ -360,12 +360,12 @@ function VistaCitas({ onRefresh }: { onRefresh: () => void }) {
       <div className="md:col-span-5 lg:col-span-4 bg-white border border-accent p-5 self-start">
         <div className="flex items-center justify-between mb-4">
           <button onClick={() => { if (mes === 0) { setMes(11); setAño(a => a - 1) } else setMes(m => m - 1) }}
-            className="w-8 h-8 border border-accent flex items-center justify-center text-text-muted hover:border-primary hover:text-primary transition-all">
+            className="w-8 h-8 border border-accent flex items-center justify-center text-text-muted hover:border-primary hover:text-navy transition-all">
             <ChevronLeft size={14} />
           </button>
           <span className="font-display text-lg font-light text-text">{MESES[mes]} {año}</span>
           <button onClick={() => { if (mes === 11) { setMes(0); setAño(a => a + 1) } else setMes(m => m + 1) }}
-            className="w-8 h-8 border border-accent flex items-center justify-center text-text-muted hover:border-primary hover:text-primary transition-all">
+            className="w-8 h-8 border border-accent flex items-center justify-center text-text-muted hover:border-primary hover:text-navy transition-all">
             <ChevronRight size={14} />
           </button>
         </div>
@@ -383,7 +383,7 @@ function VistaCitas({ onRefresh }: { onRefresh: () => void }) {
               <button key={dia} onClick={() => setDiaFiltro(fecha)}
                 title={cantidad > 0 ? `${cantidad} cita${cantidad !== 1 ? 's' : ''} (${NUM_PERSONAL} plazas)` : undefined}
                 className={`aspect-square flex flex-col items-center justify-center text-xs font-sans font-light transition-all duration-150 relative
-                  ${seleccionado ? 'bg-primary text-white' : esHoy ? 'border border-primary text-primary hover:bg-primary/10' : 'text-text hover:bg-surface'}`}
+                  ${seleccionado ? 'bg-navy text-white' : esHoy ? 'border border-primary text-navy hover:bg-primary/10' : 'text-text hover:bg-surface'}`}
               >
                 {dia}
                 {cantidad > 0 && (
@@ -405,7 +405,7 @@ function VistaCitas({ onRefresh }: { onRefresh: () => void }) {
             </span>
             <button
               onClick={() => setModalAbierto(true)}
-              className="flex items-center gap-1.5 bg-primary text-white px-3 py-2 font-sans text-xs font-light tracking-widest uppercase hover:bg-primary-dark transition-colors"
+              className="flex items-center gap-1.5 bg-navy text-white px-3 py-2 font-sans text-xs font-light tracking-widest uppercase hover:bg-primary-dark transition-colors"
             >
               <Plus size={12} />
               Añadir cita
@@ -444,7 +444,7 @@ function VistaCitas({ onRefresh }: { onRefresh: () => void }) {
               <div className="flex items-start justify-between gap-4">
                 <div className="flex flex-col gap-1">
                   <div className="flex items-center gap-2 flex-wrap">
-                    <span className="font-display text-2xl font-light text-primary">{b.hora}</span>
+                    <span className="font-display text-2xl font-light text-navy">{b.hora}</span>
                     <span className={`font-sans text-xs px-2 py-0.5 border ${ESTADO_ESTILOS[b.estado]}`}>
                       {ESTADO_LABEL[b.estado]}
                     </span>
@@ -460,11 +460,11 @@ function VistaCitas({ onRefresh }: { onRefresh: () => void }) {
                   </p>
                 </div>
                 <div className="flex flex-col items-end gap-1 shrink-0 text-right">
-                  <a href={`tel:${b.clienteTelefono}`} className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-primary transition-colors">
+                  <a href={`tel:${b.clienteTelefono}`} className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-navy transition-colors">
                     <Phone size={11} />
                     {b.clienteTelefono}
                   </a>
-                  <a href={`mailto:${b.clienteEmail}`} className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-primary transition-colors">
+                  <a href={`mailto:${b.clienteEmail}`} className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-navy transition-colors">
                     <Mail size={11} />
                     {b.clienteEmail}
                   </a>
@@ -602,10 +602,10 @@ function VistaClientes() {
               <div>
                 <h2 className="font-display text-2xl font-light text-text">{clienteActivo.nombre}</h2>
                 <div className="flex flex-col gap-1 mt-2">
-                  <a href={`mailto:${clienteActivo.email}`} className="flex items-center gap-2 font-sans text-xs font-light text-text-muted hover:text-primary transition-colors">
+                  <a href={`mailto:${clienteActivo.email}`} className="flex items-center gap-2 font-sans text-xs font-light text-text-muted hover:text-navy transition-colors">
                     <Mail size={12} />{clienteActivo.email}
                   </a>
-                  <a href={`tel:${clienteActivo.telefono}`} className="flex items-center gap-2 font-sans text-xs font-light text-text-muted hover:text-primary transition-colors">
+                  <a href={`tel:${clienteActivo.telefono}`} className="flex items-center gap-2 font-sans text-xs font-light text-text-muted hover:text-navy transition-colors">
                     <Phone size={12} />{clienteActivo.telefono}
                   </a>
                 </div>
@@ -798,7 +798,7 @@ function VistaBloqueos() {
           <button
             type="submit"
             disabled={guardando || !form.fecha}
-            className="flex items-center justify-center gap-2 bg-primary text-white py-3 font-sans text-sm font-light tracking-widest uppercase hover:bg-primary-dark transition-colors disabled:bg-accent disabled:text-text-muted disabled:cursor-not-allowed"
+            className="flex items-center justify-center gap-2 bg-navy text-white py-3 font-sans text-sm font-light tracking-widest uppercase hover:bg-primary-dark transition-colors disabled:bg-accent disabled:text-text-muted disabled:cursor-not-allowed"
           >
             <Plus size={14} />
             Bloquear horario
@@ -1006,7 +1006,7 @@ export default function PanelPage() {
                   key={n.key}
                   onClick={() => setVista(n.key)}
                   className={`flex items-center gap-1.5 px-3 py-2 font-sans text-xs font-light tracking-widest uppercase transition-all duration-200
-                    ${vista === n.key ? 'text-primary border-b-2 border-primary' : 'text-text-muted hover:text-primary'}`}
+                    ${vista === n.key ? 'text-navy border-b-2 border-primary' : 'text-text-muted hover:text-navy'}`}
                 >
                   {n.icon}
                   {n.label}
@@ -1019,14 +1019,14 @@ export default function PanelPage() {
               href="/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-1.5 whitespace-nowrap font-sans text-xs font-light text-text-muted hover:text-primary transition-colors"
+              className="hidden sm:flex items-center gap-1.5 whitespace-nowrap font-sans text-xs font-light text-text-muted hover:text-navy transition-colors"
             >
               <ExternalLink size={13} />
               Ver web
             </a>
             <button
               onClick={logout}
-              className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-primary transition-colors"
+              className="flex items-center gap-1.5 font-sans text-xs font-light text-text-muted hover:text-navy transition-colors"
               aria-label="Cerrar sesión"
             >
               <LogOut size={14} />
@@ -1064,7 +1064,7 @@ export default function PanelPage() {
             onClick={() => setVista(n.key)}
             aria-current={vista === n.key ? 'page' : undefined}
             className={`flex flex-col items-center justify-center gap-1 min-h-[60px] font-sans text-[11px] font-semibold transition-colors
-              ${vista === n.key ? 'text-primary' : 'text-text-muted'}`}
+              ${vista === n.key ? 'text-navy' : 'text-text-muted'}`}
           >
             <span className={`flex items-center justify-center w-12 h-7 rounded-full ${vista === n.key ? 'bg-primary/15' : ''}`}>
               {n.icon}

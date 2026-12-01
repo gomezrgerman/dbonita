@@ -4,33 +4,39 @@
 
 /* ── Clay Design System — D Bonita ───────────────────────── */
 :root {
-  --color-bg:           #faf9f7;
+  --color-bg:           #f1ede7;   /* Arena */
   --color-surface:      #ffffff;
   --color-text:         #000000;
   --color-text-muted:   #9f9b93;
   --color-text-dark:    #55534e;
-  --color-accent:       #dad4c8;
-  --color-accent-light: #eee9df;
+  --color-accent:       #d9cec2;   /* Beige calido */
+  --color-accent-light: #e9e3da;
+  --color-taupe:        #bfaf9e;   /* solo decoracion, no texto */
 
   /* ── Colores de marca D Bonita ── */
-  --color-brand:        #F9BC1A;   /* amarillo logo — D */
-  --color-brand-dark:   #D9A010;
-  --color-brand-light:  #FDE9A0;
-  --color-brand-blue:   #6CC4E6;   /* azul logo — Bonita */
-  --color-brand-blue-light: #D6EFFA;
+  --color-brand:        #ffcd4d;   /* amarillo logo — D */
+  --color-brand-dark:   #e0ac24;
+  --color-brand-light:  #fff4a9;
+  --color-brand-highlight: #ffde59;
+  --color-brand-blue:   #7dceee;   /* azul logo — Bonita */
+  --color-brand-blue-light: #e1f3ff;
+  --color-brand-sky:    #38b6ff;
+  --color-navy:         #074ba4;   /* boton principal, textos destacados */
+  --color-navy-dark:    #053a80;
+  --color-verde:        #1d8978;   /* confirmaciones */
 
   /* alias usados en componentes → ahora apuntan a colores de marca */
-  --color-primary:      #F9BC1A;
-  --color-primary-dark: #D9A010;
-  --color-pomegranate:  #F9BC1A;
-  --color-lemon:        #F9BC1A;
-  --color-lemon-light:  #FDE9A0;
-  --color-ube:          #6CC4E6;
-  --color-ube-light:    #D6EFFA;
-  --color-matcha:       #6CC4E6;
+  --color-primary:      #ffcd4d;
+  --color-primary-dark: #e0ac24;
+  --color-pomegranate:  #ffcd4d;
+  --color-lemon:        #ffcd4d;
+  --color-lemon-light:  #fff4a9;
+  --color-ube:          #7dceee;
+  --color-ube-light:    #e1f3ff;
+  --color-matcha:       #7dceee;
   --color-matcha-dark:  #000000;
-  --color-matcha-light: #D6EFFA;
-  --color-slushie:      #6CC4E6;
+  --color-matcha-light: #e1f3ff;
+  --color-slushie:      #7dceee;
 
   --shadow-clay: rgba(0,0,0,0.10) 0px 1px 1px,
                  rgba(0,0,0,0.04) 0px -1px 1px inset,
@@ -132,8 +138,8 @@ body {
 
 /* ── Primary button ──────────────────────────────────────── */
 .btn-primary {
-  background-color: var(--color-brand-blue);
-  color: #1A3A4A;
+  background-color: var(--color-navy);
+  color: #ffffff;
   padding: 0.75rem 1.75rem;
   border-radius: 12px;
   box-shadow: var(--shadow-clay);
@@ -154,6 +160,7 @@ body {
   transform: rotateZ(-4deg) translateY(-4px);
   box-shadow: rgb(0,0,0) -5px 5px;
   background-color: var(--color-brand);
+  color: var(--color-navy);
 }
 
 /* ── Secondary button ────────────────────────────────────── */

@@ -79,7 +79,7 @@ const Card: FC<iCardProps> = ({ title, description, duracion, precio, src, tag, 
               className="sm:ml-auto flex items-center gap-2 text-sm text-black px-6 py-3 rounded-card"
               style={{
                 fontWeight: 700,
-                background: '#F9BC1A',
+                background: '#ffcd4d',
                 transition: 'transform 0.18s cubic-bezier(0.22,1,0.36,1), box-shadow 0.18s',
               }}
               onMouseEnter={(e) => {

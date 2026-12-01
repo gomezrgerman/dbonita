@@ -9,35 +9,41 @@ module.exports = {
     extend: {
       colors: {
         // ── Base canvas ───────────────────────────
-        bg:      '#faf9f7',
+        bg:      '#f1ede7',   /* Arena */
         surface: '#ffffff',
         text:    '#000000',
         'text-muted': '#9f9b93',
         'text-dark':  '#55534e',
-        accent:       '#dad4c8',
-        'accent-light': '#eee9df',
+        accent:       '#d9cec2',   /* Beige calido */
+        'accent-light': '#e9e3da',
+        taupe:        '#bfaf9e',
 
         // ── Colores de marca D Bonita ─────────────
-        brand:          '#F9BC1A',   /* amarillo logo */
-        'brand-dark':   '#D9A010',
-        'brand-light':  '#FDE9A0',
-        'brand-blue':   '#6CC4E6',   /* azul logo */
-        'brand-blue-light': '#D6EFFA',
+        brand:          '#ffcd4d',   /* amarillo logo */
+        'brand-dark':   '#e0ac24',
+        'brand-light':  '#fff4a9',
+        'brand-highlight': '#ffde59',
+        'brand-blue':   '#7dceee',   /* azul logo */
+        'brand-blue-light': '#e1f3ff',
+        'brand-sky':    '#38b6ff',
+        navy:           '#074ba4',   /* boton principal */
+        'navy-dark':    '#053a80',
+        verde:          '#1d8978',   /* confirmaciones */
 
         // ── Alias (compatibilidad componentes) ───
-        primary:      '#F9BC1A',
-        'primary-dark': '#D9A010',
-        pomegranate:  '#F9BC1A',
-        lemon:        '#F9BC1A',
-        'lemon-light':  '#FDE9A0',
-        'lemon-dark':   '#D9A010',
-        ube:          '#6CC4E6',
-        'ube-light':    '#D6EFFA',
-        matcha:       '#6CC4E6',
+        primary:      '#ffcd4d',
+        'primary-dark': '#e0ac24',
+        pomegranate:  '#ffcd4d',
+        lemon:        '#ffcd4d',
+        'lemon-light':  '#fff4a9',
+        'lemon-dark':   '#e0ac24',
+        ube:          '#7dceee',
+        'ube-light':    '#e1f3ff',
+        matcha:       '#7dceee',
         'matcha-dark':  '#000000',
-        'matcha-light': '#D6EFFA',
-        slushie:      '#6CC4E6',
-        blueberry:    '#3A9DC4',
+        'matcha-light': '#e1f3ff',
+        slushie:      '#7dceee',
+        blueberry:    '#38b6ff',
       },
       fontFamily: {
         display: ['"Plus Jakarta Sans"', 'Arial', 'sans-serif'],
