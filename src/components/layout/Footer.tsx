@@ -159,7 +159,7 @@ export default function Footer() {
                 fontFamily: '"Space Mono", monospace',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = '#F9BC1A'
+                e.currentTarget.style.color = '#ffcd4d'
                 e.currentTarget.style.letterSpacing = '0.18em'
               }}
               onMouseLeave={(e) => {

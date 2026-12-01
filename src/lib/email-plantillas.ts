@@ -14,12 +14,12 @@ const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', '
 
 const C = {
   rosa: '#ffb8cb',
-  amarillo: '#F9BC1A',
-  amarilloClaro: '#FDE9A0',
-  azul: '#6CC4E6',
-  azulTexto: '#1A3A4A',
-  fondo: '#faf9f7',
-  borde: '#eee9df',
+  amarillo: '#ffcd4d',
+  amarilloClaro: '#fff4a9',
+  azul: '#7dceee',
+  navy: '#074ba4',
+  fondo: '#f1ede7',
+  borde: '#e9e3da',
   gris: '#9f9b93',
   grisOscuro: '#55534e',
 } as const
@@ -91,7 +91,7 @@ function resumen(datos: Array<[string, string]>, destacado?: [string, string]): 
 }
 
 function botonAzul(texto: string, href: string): string {
-  return `<a href="${href}" style="display:inline-block;margin:0 8px 8px 0;padding:13px 24px;border-radius:12px;background:${C.azul};color:${C.azulTexto};text-decoration:none;font-size:14px;font-weight:700">${texto}</a>`
+  return `<a href="${href}" style="display:inline-block;margin:0 8px 8px 0;padding:13px 24px;border-radius:12px;background:${C.navy};color:#ffffff;text-decoration:none;font-size:14px;font-weight:700">${texto}</a>`
 }
 
 function botonBorde(texto: string, href: string): string {
